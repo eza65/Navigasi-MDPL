@@ -1,0 +1,17 @@
+﻿# Flutter & Dart build
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+
+# ESP32 & Arduino build
+.pio/
+build/
+*.bin
+*.elf
+*.map
+*.zip
+.vscode/
